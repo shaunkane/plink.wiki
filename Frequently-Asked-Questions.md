@@ -1,10 +1,37 @@
 ## What are the system requirements?
 
+Plink should work in any modern browser that supports the [Web Audio API](https://caniuse.com/?search=webaudio) on desktop or mobile. Games made using plink support keyboard input or touch input on any devices that support them. 
+
 ## What can I build with plink?
+
+Plink is designed to support creation of simple, shareable audio games. The [examples]() directory includes a list of games that I've made using the library. Some types of games that have been created include:
+
+- Choose your own adventure / text games
+- Action games
+- Puzzle games
+- Rhythm games 
 
 ## What can't I build with plink?
 
+By design, plink games are simple and lack many advanced features. Specifically, plink currently provides no support for:
+
+- synthesizing new sounds;
+- 3D audio (or even complex 2D audio);
+
+
+## In what ways is plink accessible?
+
+See the page on [Accessibility]().
+
+## What do I need to get started making my own games?
+
 ## Can I publish games made with plink?
+
+Yes! 
+
+Plink is published under the [Mozilla Public License version 2.0](https://www.mozilla.org/en-US/MPL/2.0/). This means that you can include this code in any games you make, including commercial games. However, you must include the licensing information with your product. If you make any changes to the plink library itself, you must publish those changes via the same open source license; this does not apply to the rest of your code. tl;drLegal provides a good [summary of the MPL v2 license in plain English.](https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2))
+
+
 
 ## Why is it called plink?
 
@@ -15,5 +42,6 @@ A few years ago, along with my students, I developed another audio games library
 - Input methods that were standardized across games;
 - (Relatively) easy sharing of games.
 
-Plink was built from scratch and makes some different design decisions. Most notably is that plink apps can be hosted anywhere rather than living on a centralized server. Both Bonk and Plink are onomatopoetic, while plink is smaller and more focused in scope.
+Plink was built from scratch and makes some different design decisions. The most notable change is that plink apps can be hosted anywhere rather than living on a centralized server. Both Bonk and Plink are onomatopoetic, while plink is smaller and more focused in scope.
 
+## I don't like plink. What else can I use to make accessible games?
