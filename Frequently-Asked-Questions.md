@@ -10,14 +10,17 @@ Plink is designed to support creation of simple, shareable audio games. The [exa
 - Action games
 - Puzzle games
 - Rhythm games 
+- Trivia games
 
 ## What can't I build with plink?
 
 By design, plink games are simple and lack many advanced features. Specifically, plink currently provides no support for:
 
 - synthesizing new sounds;
-- 3D audio (or even complex 2D audio);
+- 3D audio (or even complex 2D audio, such as moving sound sources);
+- custom input schemes (such as text input).
 
+In general, plink should work well for small and simple games but probably won't scale to any kind of complicated game. Of course, plink is open source and so you can change it and add features to suit your needs. Plink's audio features are built on top of the [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) and so you can extend Plink's audio capabilities using Web Audio.
 
 ## In what ways is plink accessible?
 
@@ -25,13 +28,15 @@ See the page on [Accessibility]().
 
 ## What do I need to get started making my own games?
 
+
+
 ## Can I publish games made with plink?
 
 Yes! 
 
 Plink is published under the [Mozilla Public License version 2.0](https://www.mozilla.org/en-US/MPL/2.0/). This means that you can include this code in any games you make, including commercial games. However, you must include the licensing information with your product. If you make any changes to the plink library itself, you must publish those changes via the same open source license; this does not apply to the rest of your code. tl;drLegal provides a good [summary of the MPL v2 license in plain English.](https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2))
 
-
+See the [Publishing]() page for more information about how to get your games online.
 
 ## Why is it called plink?
 
