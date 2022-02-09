@@ -1,0 +1,1 @@
+This page provides instructions for getting started with making your own game using plink.
