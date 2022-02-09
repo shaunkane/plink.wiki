@@ -18,6 +18,7 @@ By design, plink games are simple and lack many advanced features. Specifically,
 
 - synthesizing new sounds;
 - 3D audio (or even complex 2D audio, such as moving sound sources);
+- custom text-to-speech voices;
 - custom input schemes (such as text input).
 
 In general, plink should work well for small and simple games but probably won't scale to any kind of complicated game. Of course, plink is open source and so you can change it and add features to suit your needs. Plink's audio features are built on top of the [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) and so you can extend Plink's audio capabilities using Web Audio.
@@ -50,3 +51,5 @@ A few years ago, along with my students, I developed another audio games library
 Plink was built from scratch and makes some different design decisions. The most notable change is that plink apps can be hosted anywhere rather than living on a centralized server. Both Bonk and Plink are onomatopoetic, while plink is smaller and more focused in scope.
 
 ## I don't like plink. What else can I use to make accessible games?
+
+If plink isn't the right fit 
