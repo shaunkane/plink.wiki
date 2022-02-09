@@ -13,7 +13,7 @@ To publish your game, simply upload all of these files to a server and share the
 
 ## Publishing on itch.io
 
-[itch.io](https://itch.io) is a platform for publishing and playing independent games. You can upload your HTML games to itch.io using [this guide](https://itch.io/docs/creators/html5). [Here]() is an example of a plink game hosted on itch.io.
+[itch.io](https://itch.io) is a platform for publishing and playing independent games. You can upload your HTML games to itch.io using [this guide](https://itch.io/docs/creators/html5). [Here is an example of a plink game hosted on itch.io.]()
 
 ## Running games locally
 
