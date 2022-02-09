@@ -1,6 +1,13 @@
 Welcome to the plink wiki!
 
+## Playing games
 - [[How to Play]]
+- [[Accessibility]]
+
+## Creating your own games
 - [[Quick Start]]
-- Examples
+- [[Example Code]]
+- [[Publishing]]
+
+## General
 - [[Frequently Asked Questions]]
