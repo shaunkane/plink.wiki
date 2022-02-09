@@ -1,10 +1,14 @@
-## Getting started
+This page contains code snippets that show off plink's various features. These examples are not self contained; instead, the page links to full projects (from the `examples` directory) that include these features.
+
+See [[Quick Start]] for an overview of the various files used in a plink game.
 
 ### Main functions and classes
 
 ## Speech
 
 ## Playing sound effects
+
+## Loading sound effects from Freesound
 
 ### Controlling volume and pan
 
@@ -15,3 +19,6 @@
 ## User input
 
 ## Timed events
+
+## Adding a visual UI
+
