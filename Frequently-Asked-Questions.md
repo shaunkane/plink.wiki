@@ -21,7 +21,7 @@ By design, plink games are simple and lack many advanced features. Specifically,
 - custom text-to-speech voices;
 - custom input schemes (such as text input).
 
-In general, plink should work well for small and simple games but probably won't scale to any kind of complicated game. Of course, plink is open source and so you can change it and add features to suit your needs. Plink's audio features are built on top of the [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) and so you can extend Plink's audio capabilities using Web Audio.
+In general, plink should work well for small and simple games but probably won't scale to any kind of complicated game. Of course, plink is open source and so you can change it and add features to suit your needs. Plink's audio features are built on top of the [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) and so you can extend Plink's audio capabilities using Web Audio. This document also lists some [alternative tools for making audio games.](https://github.com/shaunkane/plink/wiki/Frequently-Asked-Questions#i-dont-like-plink-what-else-can-i-use-to-make-accessible-games)
 
 ## In what ways is plink accessible?
 
