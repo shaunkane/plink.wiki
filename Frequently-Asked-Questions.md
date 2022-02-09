@@ -52,4 +52,10 @@ Plink was built from scratch and makes some different design decisions. The most
 
 ## I don't like plink. What else can I use to make accessible games?
 
-If plink isn't the right fit 
+If plink isn't the right fit for your project, you certainly have other options. In some cases, you may be able to achieve your changes by editing plink's source code. If that doesn't work, plink largely leverages the [Web Audio API](https://caniuse.com/?search=webaudio), so you may be able to achieve your goals using that library directly.
+
+In addition, here are some other tools that might be useful:
+
+- [Quorum](https://quorumlanguage.com) is a programming language designed with accessibility in mind. Quorum provides tools for creating both video- and audio-based games.
+- [syngen](https://github.com/nicross/syngen) is another JavaScript library for creating audio games. syngen provides more robust support for synthesizing and managing audio.
+- [Twine](https://twinery.org) is a user-friendly tool that primarily focuses on creating text-based games on the web. However, it is possible to make Twine games that are not accessible; see [Damon Wakes' article](https://damonwakes.wordpress.com/2019/11/14/make-your-twine-games-more-accessible/) for guidance.
