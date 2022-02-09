@@ -25,11 +25,11 @@ In general, plink should work well for small and simple games but probably won't
 
 ## In what ways is plink accessible?
 
-See the page on [Accessibility]().
+See the page on [[Accessibility]].
 
 ## What do I need to get started making my own games?
 
-See the [Quick Start] page for instructions on setting up your first game.
+See the [[Quick Start]] page for instructions on setting up your first game.
 
 Plink games are written in JavaScript. You should probably have some basic knowledge of JavaScript before trying to make your own game. Personally I have found [Mozilla Developer Network](https://developer.mozilla.org/en-US/) to be a very helpful reference while creating plink. To understand how the code works, you should be familiar with JavaScript [classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes), [events](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events), [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), [async/await functions](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await), and the [Document Object Model (DOM)](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction). Since plink provides control of audio playback, you shouldn't need to know much about [web audio](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) unless you want to change the underlying source code.
 
@@ -41,7 +41,11 @@ Yes!
 
 Plink is published under the [Mozilla Public License version 2.0](https://www.mozilla.org/en-US/MPL/2.0/). This means that you can include this code in any games you make, including commercial games. However, you must include the licensing information with your product. If you make any changes to the plink library itself, you must publish those changes via the same open source license; this does not apply to the rest of your code. tl;drLegal provides a good [summary of the MPL v2 license in plain English.](https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2))
 
-See the [Publishing]() page for more information about how to get your games online.
+See the [[Publishing]] page for more information about how to get your games online.
+
+## Can I use plink in my educational activities?
+
+Yes, that would be awesome! If you are planning to use plink as part of a course or workshop, I would love to hear about it. With the right documentation and starter projects, plink could be used in an introductory programming course or workshop.
 
 ## Why is it called plink?
 
