@@ -8,13 +8,13 @@ See [[Quick Start]] for an overview of the various files used in a plink game. F
 
 ## Playing sound effects
 
-## Loading sound effects from Freesound
-
 ### Controlling volume and pan
 
-## Combining speech and sound effects
+### Loading sound effects from Freesound
 
-## Background sound
+### Combining speech and sound effects
+
+### Background sound
 
 ## User input
 
