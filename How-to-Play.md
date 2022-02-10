@@ -22,4 +22,6 @@ The keyboard mappings are as follows:
 
 ## Interacting with screen readers
 
-Plink games are self-voicing: they provide their own audio output and directly accept keyboard or touch input. Screen readers can interfere with the game, preventing the game from outputting audio or accepting input. To play these games, it's recommended to temporarily disable your screen reader while playing the game. (If there's a better way to handle this, please let me know!)
+Plink games are self-voicing: they provide their own audio output and directly accept keyboard or touch input. Screen readers can interfere with the game, preventing the game from outputting audio or accepting input. To play these games, it's recommended to temporarily disable your screen reader while playing the game. 
+
+(If there's a better way to handle this, please let me know!)
