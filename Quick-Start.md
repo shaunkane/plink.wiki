@@ -1,6 +1,6 @@
 This page provides instructions for getting started with making your own game using plink.
 
-## The quickest way to get started
+## Creating a simple game
 
 1. Download a copy of this repository
 1. Copy the contents of the `template` directory to a new location
