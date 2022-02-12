@@ -22,3 +22,4 @@ See [[Quick Start]] for an overview of the various files used in a plink game. F
 
 ## Adding a visual UI
 
+## Game state
