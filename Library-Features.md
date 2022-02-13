@@ -23,10 +23,43 @@ window.AudioManager.speak("Hello world");
 Additionally, you can specify a preferred voice, or include a callback function that executes when the speech is completed. The [rhythm game](https://github.com/shaunkane/plink/tree/main/examples/rhythm) demonstrates these features.
 
 ## Loading and playing sound effects
+Plink provides a simplified method for playing sound effects. First, you must load a sound file before your game begins. This is typically done in the `gameSetup` function. For example, to load a sound file named `thunder.wav`, you would enter:
+```
+async function gameSetup() {
+  await window.AudioManager.addSound("thunder", "thunder.wav");
+}
+```
+Later, you can play the sound as follows:
+```
+window.AudioManager.play("thunder");
+```
+It is also possible to specify the volume and panning of the sound. For example, to play the thunder sound at half volume and on the right speaker only, you would enter:
+```
+window.AudioManager.play("thunder", {volume: 0.5, panValue: 1);
+```
 
 ### Loading sound effects from Freesound
+Typically, a game designer will need to find, download, or create sounds for their games. See [[Frequently Asked Questions]] for suggestions about finding sound effects.
+
+However, plink includes a feature that automatically finds and loads sound effects based on their text description. When using this feature, plink searches [freesound.org](https://freesound.org) for your chosen search terms and automatically chooses a brief sound that matches the description. This allows you to quickly prototype games in code only, without having to first hunt down sound files.
+
+For example, to include a cow's "moo" sound in your game, you can simply type:
+```
+async function gameSetup() {
+  await window.AudioManager.addFreesound("moo", YOUR_FREESOUND_KEY);
+}
+```
+To use this feature, you must first set up a [Freesound API key](https://freesound.org/help/developers/).
+
+Note that this feature automatically chooses a sound based on the sound name, and that sound may not necessarily be a good fit for your game. This feature is mostly useful for early prototyping, so that you can get started coding and find the right sounds later.
 
 ### Combining speech and sound effects
+Plink provides support for interleaving speech and sound effects without having to worry about managing a queue of sounds. For example, after loading the `thunder` sound, you can type:
+```
+window.AudioManager.speakWithSoundEffects("It was a dark and stormy night {{thunder}} Seriously, it was very scary.");
+```
+
+Running this code will cause plink to read the first sentence ("It was a dark and stormy night"), then play the thunder sound effect, then read the second sentence.
 
 ### Background sound
 Background sound can be played by first loading a sound, then playing it with the `loop: true` parameter included. For example, if you previously loaded a sound called "rain", you could loop it by typing
