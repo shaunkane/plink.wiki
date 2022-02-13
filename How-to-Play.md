@@ -4,6 +4,9 @@ Games made with plink are primarily audio games; while they may have on-screen e
 
 Games made with plink are simply web pages, and can be run in any modern web browser on desktop or mobile.
 
+### Issues with mobile browsers
+Recent versions of Safari on iOS, and perhaps other mobile browsers, refuse to play any audio or speech before the user taps a button. On these platforms, no sound will play (and seemingly nothing will happen) when the game loads. Tapping the screen once will start the game and audio.
+
 ## Controlling a game
 
 Plink uses a **virtual controller** interface to control all games. This virtual controller includes the following buttons: _Up, Down, Left, Right, A, B,_ and _Start._ While the set of buttons is limited, it's enough to create many types of games. More importantly, it allows any game to be controlled by a keyboard or by touch. 
