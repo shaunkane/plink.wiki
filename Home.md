@@ -6,7 +6,7 @@ plink is a library for creating simple, shareable audio games.
 
 ## Creating your own games
 - [[Quick Start]]
-- [[Examples]]
+- [[Language Features]]
 - [[Publishing]]
 
 ## General
