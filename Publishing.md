@@ -15,8 +15,6 @@ To publish your game, simply upload all of these files to a server and share the
 
 [itch.io](https://itch.io) is a platform for publishing and playing independent games. You can upload your HTML games to itch.io using [this guide](https://itch.io/docs/creators/html5). 
 
-[Here is an example of a plink game hosted on itch.io.]()
-
 ## Running games locally
 
 In general, it is not recommended to play plink games by opening the HTML files directly on your device, as your browser's security policies will likely prevent your game from loading its own audio files. For that reason, plink games currently must be run on a server. During testing, I found it helpful to use a simple local web server like [http-server](https://www.npmjs.com/package/http-server), and you might also.
