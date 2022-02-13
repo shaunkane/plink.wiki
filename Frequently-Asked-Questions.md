@@ -75,4 +75,5 @@ In addition, here are some other tools that might be useful:
 
 - [Quorum](https://quorumlanguage.com) is a programming language designed with accessibility in mind. Quorum provides tools for creating both video- and audio-based games.
 - [syngen](https://github.com/nicross/syngen) is another JavaScript library for creating audio games. syngen provides more robust support for synthesizing and managing audio.
+- [lucia](https://github.com/luciasoftware/lucia) is another audio game engine, written in Python.
 - [Twine](https://twinery.org) is a user-friendly tool that primarily focuses on creating text-based games on the web. However, it is possible to make Twine games that are not accessible; see [Damon Wakes' article](https://damonwakes.wordpress.com/2019/11/14/make-your-twine-games-more-accessible/) for guidance.
