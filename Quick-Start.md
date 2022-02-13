@@ -19,4 +19,4 @@ Games created with plink generally include the following files:
 
 In general, you can make your game entirely by editing the `gameLogic.js` file. You should only need to edit the other files if you want to change something about how the library works, or if you wish to change how the user interface appears in the web browser.
 
-Once you have a sense of how this all works, you can see more details about what you can do in the [[Language Features]] section. You can also learn about [[Publishing]] games made with plink.
+Once you have a sense of how this all works, you can see more details about what you can do in the [[Library Features]] section. You can also learn about [[Publishing]] games made with plink.
