@@ -16,7 +16,11 @@ The library's capabilities can be accessed in your JavaScript code by accessing 
 Most features are available via the AudioManager object. The rest of this document shows brief examples of the library's main features.
 
 ## Speech
-Plink uses the browser's built-in text-to-speech engine. To speak out some text, use `window.AudioManager.speak('text')`. Additionally, you can specify a preferred voice, or include a callback function that executes when the speech is completed. The [rhythm game](https://github.com/shaunkane/plink/tree/main/examples/rhythm) demonstrates these features.
+Plink uses the browser's built-in text-to-speech engine. To speak out some text, use `window.AudioManager.speak`. For example, you can use the following code to issue a greeing:
+```
+window.AudioManager.speak("Hello world");
+```
+Additionally, you can specify a preferred voice, or include a callback function that executes when the speech is completed. The [rhythm game](https://github.com/shaunkane/plink/tree/main/examples/rhythm) demonstrates these features.
 
 ## Loading and playing sound effects
 
@@ -25,7 +29,7 @@ Plink uses the browser's built-in text-to-speech engine. To speak out some text,
 ### Combining speech and sound effects
 
 ### Background sound
-Background sound can be played by first loading a sound, then playing it with the "loop: true" parameter included. For example, if you previously loaded a sound called "rain", you could loop it by typing
+Background sound can be played by first loading a sound, then playing it with the `loop: true` parameter included. For example, if you previously loaded a sound called "rain", you could loop it by typing
 
 ```
 window.AudioManager.play("rain", {loop: true});
